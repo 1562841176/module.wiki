@@ -7,3 +7,26 @@
 
 3、加载模块： 
 加载模块使用require方法，该方法读取一个文件并执行，返回文件内部的module.exports对象
+
+//模块定义 myModel.js
+
+var name = 'Byron';
+
+function printName(){
+    console.log(name);
+}
+
+function printFullName(firstName){
+    console.log(firstName + name);
+}
+
+module.exports = {
+    printName: printName,
+    printFullName: printFullName
+}
+
+//加载模块
+
+var nameModule = require('./myModel.js');
+
+nameModule.printName();
