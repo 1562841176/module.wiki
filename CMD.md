@@ -13,3 +13,14 @@ factory是一个函数，有三个参数，function(require, exports, module)
 require 是一个方法，接受 模块标识 作为唯一参数，用来获取其他模块提供的接口：require(id)
 exports 是一个对象，用来向外提供模块接口
 module 是一个对象，上面存储了与当前模块相关联的一些属性和方法
+
+// 定义模块  myModule.js
+define(function(require, exports, module) {
+  var $ = require('jquery.js')
+  $('div').addClass('active');
+});
+
+// 加载模块
+seajs.use(['myModule.js'], function(my){
+
+});
