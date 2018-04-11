@@ -17,3 +17,11 @@ vue-router配置路由，使用webpack的require.ensure技术，也可以实现�
             // component: Hello
             component: resolve => require.ensure([], () => resolve(require('../components/Hello')), 'demo')
         }
+
+  }
+
+
+style-loader和css-loader作用是不同的。
+
+css-loader: 加载.css文件
+style-loader:使用<style>将css-loader内部样式注入到我们的HTML页面
